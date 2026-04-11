@@ -44,7 +44,7 @@ ESP32 calculates power and energy consumption
 Data is transmitted via Wi-Fi
 Cloud platform stores and visualizes the data
 User monitors usage through dashboard
-🔌 Circuit Connections
+ Circuit Connections
 ACS712        → Analog Pin (GPIO34)
 ZMPT101B      → Analog Pin (GPIO35)
 Relay Module  → GPIO5
@@ -64,15 +64,9 @@ Upload using Arduino IDE
 Real-time voltage, current, and power readings
 Cloud-based dashboard graphs
 Energy usage trends
- Screenshots
+
  Hardware Setup
-
-(Add image here)
-
 Dashboard Output
-
-(Add screenshot here)
-
 Applications
 Smart homes
 Industrial energy monitoring
@@ -86,4 +80,4 @@ Not utility-grade certified
  Mobile App integration
  AI-based energy prediction
  Smart prepaid billing system
-⚡ Integration with smart grid
+ Integration with smart grid
