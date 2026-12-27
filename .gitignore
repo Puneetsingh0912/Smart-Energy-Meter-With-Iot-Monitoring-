@@ -1,0 +1,13 @@
+# Wi-Fi password and Blynk token
+secrets.h
+
+# Build output
+build/
+*.bin
+*.elf
+tests/test_energy_math
+
+# Editor / OS
+.vscode/
+.DS_Store
+Thumbs.db
